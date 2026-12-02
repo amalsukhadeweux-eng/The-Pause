@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "The Pause – Mindful Shopping",
+  "short_name": "The Pause",
+  "description": "A little space between wanting and buying.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5ecdd",
+  "theme_color": "#713b49"
+}
